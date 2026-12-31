@@ -10,7 +10,7 @@
 
 A comparative genomics pipeline for identifying and characterising tissue-specific and stress-responsive long non-coding RNAs (lncRNAs) in conifers using minimap2, bedtools, and GO/KEGG enrichment analysis.
 
-Developed as part of an MSc thesis at Umeå University, initially applied to *Pinus sylvestris* under cold and drought stress conditions across needle and root tissues. Being extended to *Picea abies* (Norway spruce) including stress response and embryogenesis samples.
+Developed as part of an MSc thesis at Umeå University, applied to *Pinus sylvestris* (Scots pine) and *Picea abies* (Norway spruce) under cold and drought stress across needle and root tissues, with somatic and zygotic embryo samples in spruce.
 
 **Contact Information:**
 - Email: kvs.ms.2512@gmail.com
@@ -160,7 +160,7 @@ results/
 
 ## Multi-species Analysis
 
-The pipeline is designed to be species-agnostic. It has been applied to *Pinus sylvestris* and is being extended to *Picea abies* (Norway spruce) for both stress response and embryogenesis comparisons.
+The pipeline is designed to be species-agnostic. It has been applied to *Pinus sylvestris* for stress response, and to *Picea abies* (Norway spruce) for both stress response and embryogenesis comparisons.
 
 ### Running for a new species
 
